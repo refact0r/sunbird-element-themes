@@ -328,6 +328,8 @@
 }
 
 /* The element rules. */
+@font-face { font-family: "DM Mono"; src: url("fonts/DMMono-Regular.ttf"); }
+@font-face { font-family: "DM Mono"; src: url("fonts/DMMono-Medium.ttf"); }
 @font-face { font-family: "gg sans"; src: local("DM Mono"); }
 @font-face { font-family: "gg sans mono"; src: local("DM Mono"); }
 @font-face { font-family: "ABC Ginto Nord"; src: local("DM Mono"); }

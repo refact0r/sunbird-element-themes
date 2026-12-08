@@ -15,10 +15,7 @@
 
 Copy the `.theme.css` files into Sunbird's `themes` folder and pick one in the Themes tab.
 
-Fonts:
-
-- midnight uses Figtree. Copy the `fonts` folder into the `themes` folder too, so that `themes/fonts/Figtree-Variable.ttf` exists.
-- system24 uses DM Mono if it is installed on the Mac. Without it, Discord's own font stays.
+Copy the `fonts` folder into the `themes` folder too, so that `themes/fonts/` holds the font files. Both themes need it: midnight uses Figtree, system24 uses DM Mono (regular and medium), each loaded from those files, so neither has to be installed on the Mac.
 
 ## what is in a file
 
@@ -26,4 +23,4 @@ Each file is one ordinary Sunbird theme: the `:root` token colors first, then th
 
 ## fonts
 
-Figtree is by Erik Kennedy, under the SIL Open Font License. The license is in `fonts/OFL.txt`.
+Figtree is by Erik Kennedy, under the SIL Open Font License; the license is in `fonts/OFL-Figtree.txt`. DM Mono is by the DM Mono Project Authors, under the SIL Open Font License; the license is in `fonts/OFL-DMMono.txt`.
