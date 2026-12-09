@@ -1,0 +1,70 @@
+/*
+ * @name midnight (translucent)
+ * Midnight's background flavor (themes/flavors/midnight-background.theme.css) for a window with
+ * no backdrop blur: the same hues, panels a little denser than its 60% so text holds over a moving
+ * background, and floating surfaces at the flavor's --bg-floating.
+ */
+:root {
+    --bg-1: hsla(220, 6%, 34%, 0.35);
+    --bg-2: hsla(220, 6%, 28%, 0.35);
+    --bg-3: hsla(220, 6%, 24%, 0.4);
+    --bg-4: hsla(220, 6%, 10%, 0.45);
+    --bg-floating: hsla(220, 15%, 13%, 0.94);
+    /* A glass edge: a faint light rim, lighter than the panel it bounds. */
+    --border: hsla(210, 40%, 88%, 0.12);
+
+    /* Lighter than the background flavor's text (85, 70, 50, 35% from --text-2 down), most at
+       the bottom: over a live background its muted text and timestamps disappear. */
+    --text-1: hsl(220, 45%, 96%);
+    --text-2: hsl(220, 30%, 89%);
+    --text-3: hsl(220, 22%, 78%);
+    --text-4: hsl(220, 16%, 64%);
+    --text-5: hsl(220, 14%, 54%);
+
+    --background-surface-high: var(--bg-floating);
+    --background-surface-higher: var(--bg-floating);
+    --background-surface-highest: var(--bg-floating);
+
+    /* Settings and other modals are dense text laid over the page: they stay opaque. */
+    --background-base-low: hsl(220, 15%, 10%);
+    --background-base-lowest: hsl(220, 15%, 10%);
+    --modal-background: hsl(220, 15%, 10%);
+    /* The chat's base colour, which Discord fades the messages into behind the typing line: none, so no dark band. */
+    --background-base-lower: #00000000;
+    --modal-footer-background: hsl(220, 15%, 10%);
+
+    /* Ink on accent fills stays opaque: colors.css draws it with --bg-4, which is a surface here. */
+    --text-0: hsla(220, 15%, 10%, 1);
+    --badge-primary-text: var(--text-0);
+    --checkbox-icon-active: var(--text-0);
+    --control-critical-primary-icon-active: var(--text-0);
+    --control-critical-primary-icon-default: var(--text-0);
+    --control-critical-primary-icon-hover: var(--text-0);
+    --control-critical-primary-text-active: var(--text-0);
+    --control-critical-primary-text-default: var(--text-0);
+    --control-critical-primary-text-hover: var(--text-0);
+    --control-expressive-icon-active: var(--text-0);
+    --control-expressive-icon-default: var(--text-0);
+    --control-expressive-icon-hover: var(--text-0);
+    --control-expressive-text-active: var(--text-0);
+    --control-expressive-text-default: var(--text-0);
+    --control-expressive-text-hover: var(--text-0);
+    --control-overlay-primary-icon-active: var(--text-0);
+    --control-overlay-primary-icon-default: var(--text-0);
+    --control-overlay-primary-icon-hover: var(--text-0);
+    --control-overlay-primary-text-active: var(--text-0);
+    --control-overlay-primary-text-default: var(--text-0);
+    --control-overlay-primary-text-hover: var(--text-0);
+    --control-primary-icon-active: var(--text-0);
+    --control-primary-icon-default: var(--text-0);
+    --control-primary-icon-hover: var(--text-0);
+    --control-primary-text-active: var(--text-0);
+    --control-primary-text-default: var(--text-0);
+    --control-primary-text-hover: var(--text-0);
+    --notice-text-critical: var(--text-0);
+    --notice-text-info: var(--text-0);
+    --notice-text-positive: var(--text-0);
+    --notice-text-warning: var(--text-0);
+    --text-overlay-light: var(--text-0);
+    --white: var(--text-0);
+}

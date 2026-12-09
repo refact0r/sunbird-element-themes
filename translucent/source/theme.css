@@ -1,0 +1,33 @@
+/* Midnight translucent: what changes over ../theme.css when the window's backdrop is a shader. */
+
+/* The backdrop goes: what is behind the window shows in the gaps between the panels. Two unnamed frames above the workspace paint Discord's base fill under everything; their fill is tinted away. */
+#workspace { background: transparent; }
+#root > div > div > div, #root > div > div > div > div > div { background-tint: #ffffff00; }
+
+/* Discord's own hover and selection fills on list rows, in the accent: its states and fades are kept, only the color changes. */
+#sidebar-nav #mh*, #member-list-aside #mh* { background-tint: var(--accent-2); }
+
+/* The composer's + in the accent. */
+#attach::icon { color: var(--accent-2); }
+
+/* Glass edges: a half-point rim on every panel; the header and the inbox still meet without one. */
+#rail-nav > #rail, #sidebar-nav, #user-panels, #chat-pane, #member-list-aside, #friends-tab-panel,
+#friends-active-now, #dm-profile-aside, #channel-header, #friends-header, #title-bar #inbox { border-width: 0.5px; }
+#title-bar #inbox { border-left-width: 0; }
+#channel-header, #friends-header { border-right-width: 0; }
+
+/* Frosted glass: what is behind each panel is blurred, as in Midnight's web background flavor (12px). */
+#rail-nav > #rail::box, #sidebar-nav::box, #user-panels::box, #chat-pane::box, #member-list-aside::box, #friends-tab-panel::box,
+#friends-active-now::box, #dm-profile-aside::box, #channel-header::box, #friends-header::box, #title-bar #inbox::box { backdrop-filter: blur(12px); }
+
+/* The fades Discord paints in its own panel colour, which show as dark bands over the glass: behind the composer. */
+#composer-area > #composer-backing { display: none; }
+
+/* Settings stay opaque: dense text laid over the page. They painted with the chat's base colour, which is see-through here. */
+#settings-sidebar, #settings-content, #user-settings-sidebar, #user-settings-content { background: hsl(220, 15%, 10%); }
+
+/* The composer: one dark glass fill (its inner box painted a second, grey one, with its own corners), its
+   corners concentric with the chat panel's 16px, 8px inside it. */
+#composer-area > div:nth-child(4) { background: hsla(225, 12%, 9%, 0.4); }
+#composer-area > div:nth-child(4), #composer-area > div:nth-child(4) > div:nth-child(2) { border-radius: 8px; }
+#composer-area > div:nth-child(4) > div:nth-child(2) { background: transparent; }

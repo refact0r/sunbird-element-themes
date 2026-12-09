@@ -353,7 +353,7 @@
 
 /* Empty the title bar (title, back/forward, help), as Midnight does. The inbox button stays and becomes the right end of the channel header: the header panel stops 49px short and has no right border or right corners, and the inbox button is a 49px panel with no left border or left corners, placed exactly there. (It cannot simply sit on top of a full-width header: the title bar is painted before the header, so the header would cover it.) */
 #title-bar > div:nth-child(2), #title-bar > div:nth-child(3), #title-bar #help-link { display: none; }
-#title-bar > div:nth-child(4) { top: 12px; right: 12px; height: 49px; }
+#title-bar > div:nth-child(4) { top: 100%; margin-top: -20px; right: 12px; height: 49px; }
 #title-bar #inbox {
   border-left-width: 0;
   border-top-left-radius: 0;

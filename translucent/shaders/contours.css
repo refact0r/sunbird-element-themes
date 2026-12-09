@@ -1,0 +1,69 @@
+/* Papercut: light frosted panels, blurred a little further, over the flat bands. */
+#rail-nav > #rail, #sidebar-nav, #user-panels, #chat-pane, #member-list-aside, #friends-tab-panel,
+#friends-active-now, #dm-profile-aside, #channel-header, #friends-header, #title-bar #inbox { background: hsla(220, 30%, 92%, 0.11); }
+#rail-nav > #rail::box, #sidebar-nav::box, #user-panels::box, #chat-pane::box, #member-list-aside::box, #friends-tab-panel::box,
+#friends-active-now::box, #dm-profile-aside::box, #channel-header::box, #friends-header::box, #title-bar #inbox::box { backdrop-filter: blur(18px); }
+
+/* Brighter text over the darker bands. */
+:root {
+  --app-message-embed-secondary-text: #eef1f7;
+  --content-inventory-overlay-text-primary: #eef1f7;
+  --control-expressive-background-hover: #eef1f7;
+  --control-overlay-primary-background-hover: #eef1f7;
+  --midnight-translucent-text-2: #eef1f7;
+  --reaction-text-active: #eef1f7;
+  --reaction-text-hover: #eef1f7;
+  --text-strong: #eef1f7;
+  --content-inventory-overlay-text-secondary: #dde2ec;
+  --control-expressive-background-active: #dde2ec;
+  --control-icon-only-icon-active: #dde2ec;
+  --control-icon-only-icon-hover: #dde2ec;
+  --control-overlay-primary-background-active: #dde2ec;
+  --control-overlay-secondary-icon-active: #dde2ec;
+  --control-overlay-secondary-icon-default: #dde2ec;
+  --control-overlay-secondary-icon-hover: #dde2ec;
+  --control-overlay-secondary-text-active: #dde2ec;
+  --control-overlay-secondary-text-default: #dde2ec;
+  --control-overlay-secondary-text-hover: #dde2ec;
+  --control-secondary-icon-active: #dde2ec;
+  --control-secondary-icon-default: #dde2ec;
+  --control-secondary-icon-hover: #dde2ec;
+  --control-secondary-text-active: #dde2ec;
+  --control-secondary-text-default: #dde2ec;
+  --control-secondary-text-hover: #dde2ec;
+  --icon-strong: #dde2ec;
+  --input-text-default: #dde2ec;
+  --input-text-error-default: #dde2ec;
+  --interactive-icon-active: #dde2ec;
+  --interactive-icon-hover: #dde2ec;
+  --interactive-text-active: #dde2ec;
+  --interactive-text-hover: #dde2ec;
+  --midnight-translucent-text-3: #dde2ec;
+  --reaction-text-default: #dde2ec;
+  --text-default: #dde2ec;
+  --channel-icon: #c0c7d6;
+  --channels-default: #c0c7d6;
+  --control-icon-only-icon-default: #c0c7d6;
+  --icon-default: #c0c7d6;
+  --icon-link: #c0c7d6;
+  --icon-muted: #c0c7d6;
+  --icon-status-offline: #c0c7d6;
+  --icon-subtle: #c0c7d6;
+  --interactive-icon-default: #c0c7d6;
+  --interactive-text-default: #c0c7d6;
+  --midnight-translucent-offline: #c0c7d6;
+  --midnight-translucent-text-4: #c0c7d6;
+  --text-muted: #c0c7d6;
+  --text-status-offline: #c0c7d6;
+  --text-subtle: #c0c7d6;
+  --textbox-markdown-syntax: #c0c7d6;
+  --channel-text-area-placeholder: #a6afc2;
+  --chat-text-muted: #a6afc2;
+  --control-critical-secondary-background-active: #a6afc2;
+  --control-secondary-background-active: #a6afc2;
+  --gradient-progress-pill-background: #a6afc2;
+  --input-placeholder-text-default: #a6afc2;
+  --interactive-muted: #a6afc2;
+  --midnight-translucent-text-5: #a6afc2;
+  --spine-default: #a6afc2;
+}
